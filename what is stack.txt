@@ -1,0 +1,52 @@
+what is stack ?
+* A linear list which allows insertion and deletion of an element at one end only is called stack.
+* The insertion operation is called as push and deletion operation as POP.
+* The most accessible elements in stack is known as top.
+* The elements can only be removed in the opposite orders from that in which they were added to the stack.
+* Such a linear list us referred to as a LIFO(last in first out) list.
+
+
+# Application of Stack:
+* recursion.
+* keeping track of function calls.
+* Evaluation of expressions.
+* Reversing characters.
+* Servicing hardware interrupts.
+* Solving combinational problems using backtracking.
+* Expression Conversion(Infix to postfix, Infix to prefix).
+* Game playing(chess).
+* Microsoft word(undo/redo)
+* Compiler--parsing syntax & expression.
+* Finding paths 
+
+
+Function: push(s, top, x)
+* this procedures inserts an element x to the top of a stack.
+* stack is represented by a vector s containing N elements.
+* A pointer top represents  the top element in the stack.
+
+1. [check for stack overflow]
+   if top>= n
+ then write("stack is overflow")
+ return														stack is empty, top=0, n=3
+2. [increment top]												push(s, top, 10)
+  top-> top+1													pop
+3. [insert element]
+   s[top]<-x
+4.[finished]
+   return
+
+
+Function: POP(s, top)
+* this function removes & returns the top element from a stack.
+* stack is representd by a vector S containing N elements.
+* a pointer top represents the top element in the stack.
+
+1.[check for stack underflow]											pop(s, top)
+  if  top=0													pop(s, top)
+  then write ('stack underflow')										pop(s, top)
+  return(0)													pop(s, top)
+2.[decrement top]
+top<- top-1
+3. [return former top element of stack]
+   return(s[top+1])
